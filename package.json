@@ -1,0 +1,10 @@
+{
+  "name": "four-buyers-one-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A site audit and costed plan for jpaustin.com, a vermiculite manufacturer on Wix.",
+  "scripts": {
+    "dev": "node init && npx --yes serve . -l 3000",
+    "start": "node init && npx --yes serve . -l 3000"
+  }
+}
